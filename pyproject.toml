@@ -1,0 +1,83 @@
+[tool.poetry]
+name = "shiplog"
+version = "0.1.0"
+description = "Terminal-native micro-task logging and standup report generator"
+authors = ["Shiplog Contributors"]
+license = "MIT"
+readme = "README.md"
+homepage = "https://github.com/shiplog/shiplog"
+repository = "https://github.com/shiplog/shiplog"
+keywords = ["cli", "tui", "standup", "logging", "productivity"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries :: Application Frameworks",
+    "Topic :: Utilities",
+]
+packages = [{ include = "shiplog" }]
+
+[tool.poetry.scripts]
+shiplog = "shiplog.cli.app:app"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.14"
+typer = { version = "^0.15", extras = ["all"] }
+textual = "^1.0"
+rich = "^13.0"
+pydantic = "^2.0"
+httpx = { version = "^0.28", optional = true }
+pyperclip = "^1.9"
+
+[tool.poetry.extras]
+sync = ["httpx"]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+pytest-cov = "^6.0"
+pytest-asyncio = "^0.25"
+textual-dev = "^1.0"
+black = "^24.0"
+ruff = "^0.9"
+mypy = "^1.14"
+pre-commit = "^4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "A", "SIM", "TCH"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--cov=shiplog --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["shiplog"]
+omit = ["tests/*", "shiplog/tui/*"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
