@@ -1,14 +1,13 @@
+<h1 align="center">Shiplog</h1>
+
 <p align="center">
-     <h1 align="center">Shiplog</h1>
-  <p align="center">
-    Terminal-native micro-task logging & standup report generator
-  </p>
+     Terminal-native micro-task logging & standup report generator
 </p>
 
 <p align="center">
-  <a href="https://github.com/shiplog/shiplog/actions"><img src="https://img.shields.io/github/actions/workflow/status/shiplog/shiplog/ci.yml?branch=main" alt="CI"></a>
-  <a href="https://pypi.org/project/shiplog/"><img src="https://img.shields.io/pypi/v/shiplog" alt="PyPI"></a>
-  <a href="https://github.com/shiplog/shiplog/blob/main/LICENSE"><img src="https://img.shields.io/github/license/shiplog/shiplog" alt="License"></a>
+     <a href="https://github.com/PulastTiwari/palt-shiplog/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/PulastTiwari/palt-shiplog/ci.yml?branch=main&label=build" alt="Build"></a>
+     <a href="https://github.com/PulastTiwari/palt-shiplog/releases"><img src="https://img.shields.io/badge/version-0.1.0--alpha-blue" alt="Version"></a>
+     <a href="https://github.com/PulastTiwari/palt-shiplog/blob/main/LICENSE"><img src="https://img.shields.io/github/license/PulastTiwari/palt-shiplog" alt="License"></a>
      <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.11--3.13-blue" alt="Python"></a>
 </p>
 
