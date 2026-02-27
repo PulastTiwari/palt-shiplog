@@ -32,12 +32,12 @@ shiplog add "Fixed JWT token refresh bug" --done --project auth --duration 30
 
 | Flag | Short | Type | Default | Description |
 |------|-------|------|---------|-------------|
-| `--done` | `-d` | flag | — | Set status to `done` |
+| `--done` | `-d` | flag | - | Set status to `done` |
 | `--doing` | `-g` | flag | yes | Set status to `doing` |
-| `--blocker` | `-b` | flag | — | Set status to `blocker` |
-| `--project` | `-p` | text | — | Project tag |
-| `--duration` | `-t` | int | — | Duration in minutes |
-| `--error` | `-e` | text | — | Error snippet (for blockers) |
+| `--blocker` | `-b` | flag | - | Set status to `blocker` |
+| `--project` | `-p` | text | - | Project tag |
+| `--duration` | `-t` | int | - | Duration in minutes |
+| `--error` | `-e` | text | - | Error snippet (for blockers) |
 
 ---
 
@@ -53,9 +53,9 @@ shiplog list --today --project auth --status done
 
 | Flag | Short | Type | Default | Description |
 |------|-------|------|---------|-------------|
-| `--today` | — | flag | false | Show only today's logs |
-| `--from` | `-f` | date | — | Start date (YYYY-MM-DD) |
-| `--to` | `-t` | date | — | End date (YYYY-MM-DD) |
+| `--today` | - | flag | false | Show only today's logs |
+| `--from` | `-f` | date | - | Start date (YYYY-MM-DD) |
+| `--to` | `-t` | date | - | End date (YYYY-MM-DD) |
 | `--project` | `-p` | text | all | Filter by project |
 | `--status` | `-s` | text | all | Filter by status |
 | `--limit` | `-l` | int | 50 | Max entries to show |
@@ -74,7 +74,7 @@ shiplog edit 42 --done --desc "Updated description"
 
 | Flag | Short | Type | Description |
 |------|-------|------|-------------|
-| `--desc` | — | text | New description |
+| `--desc` | - | text | New description |
 | `--done` | `-d` | flag | Set status to done |
 | `--doing` | `-g` | flag | Set status to doing |
 | `--blocker` | `-b` | flag | Set status to blocker |
@@ -119,8 +119,8 @@ shiplog standup --project auth --output standup.md
 | `--to` | `-t` | date | now | End date |
 | `--project` | `-p` | text | all | Filter by project |
 | `--copy` | `-c` | flag | false | Copy to clipboard |
-| `--output` | `-o` | path | — | Save to file |
-| `--raw` | — | flag | false | Output raw Markdown |
+| `--output` | `-o` | path | - | Save to file |
+| `--raw` | - | flag | false | Output raw Markdown |
 
 ---
 
@@ -163,8 +163,8 @@ shiplog export --format csv --from 2026-02-01
 |------|-------|------|---------|-------------|
 | `--output` | `-o` | text | shiplog_export | File name (no extension) |
 | `--format` | `-f` | text | md | Format: md, json, csv |
-| `--from` | — | date | — | Start date |
-| `--to` | — | date | — | End date |
+| `--from` | - | date | - | Start date |
+| `--to` | - | date | - | End date |
 | `--project` | `-p` | text | all | Filter by project |
 
 ---

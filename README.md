@@ -30,7 +30,7 @@
 
 ## What is Shiplog?
 
-Shiplog is an **ultra-low-friction** micro-task logger that lives in your terminal. Log what you're working on in seconds, then generate structured standup reports automatically — no context switching, no browser tabs, no friction.
+Shiplog is an **ultra-low-friction** micro-task logger that lives in your terminal. Log what you're working on in seconds, then generate structured standup reports automatically - no context switching, no browser tabs, no friction.
 
 ```bash
 # Log a task
@@ -45,22 +45,22 @@ shiplog dashboard
 
 ## Features
 
-- **Fast logging** — log a task in under 3 seconds
-- **Standup generation** — structured Markdown reports grouped by status
-- **TUI dashboard** — interactive, keyboard-driven terminal UI
-- **Local-first** — SQLite storage, works fully offline
-- **Project tagging** — organize logs by project
-- **Status tracking** — `done` / `doing` / `blocker`
-- **Duration tracking** — optional time tracking per task
-- **Cross-platform** — Linux, macOS, Windows
-- **Zero cost** — no accounts, no servers, no subscriptions
+- **Fast logging** - log a task in under 3 seconds
+- **Standup generation** - structured Markdown reports grouped by status
+- **TUI dashboard** - interactive, keyboard-driven terminal UI
+- **Local-first** - SQLite storage, works fully offline
+- **Project tagging** - organize logs by project
+- **Status tracking** - `done` / `doing` / `blocker`
+- **Duration tracking** - optional time tracking per task
+- **Cross-platform** - Linux, macOS, Windows
+- **Zero cost** - no accounts, no servers, no subscriptions
 
 ## Who is this for?
 
-- **Developers in daily standups** — quickly capture what was done, what is in progress, and blockers.
-- **Remote and async teams** — generate structured updates without context switching.
-- **Freelancers/consultants** — track task durations for personal reporting and invoicing context.
-- **Open-source contributors** — keep project-scoped logs when juggling multiple repos.
+- **Developers in daily standups** - quickly capture what was done, what is in progress, and blockers.
+- **Remote and async teams** - generate structured updates without context switching.
+- **Freelancers/consultants** - track task durations for personal reporting and invoicing context.
+- **Open-source contributors** - keep project-scoped logs when juggling multiple repos.
 
 ## Installation
 
@@ -139,10 +139,10 @@ unset SHIPLOG_DATA_DIR
 ## Standup Output
 
 ```markdown
-# Standup — Feb 26, 2026
+# Standup - Feb 26, 2026
 
 ## Done
-- [10:34] Set up CI pipeline (#infra) — 30 min
+- [10:34] Set up CI pipeline (#infra) - 30 min
 
 ## In Progress
 - [14:12] Refactoring user service (#backend)
@@ -231,4 +231,4 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guid
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+MIT - see [LICENSE](LICENSE) for details.

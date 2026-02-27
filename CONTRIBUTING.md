@@ -53,25 +53,25 @@ poetry run pre-commit install
 
 ## Code Standards
 
-- **Python 3.11+** — use modern syntax and type hints
-- **Type annotations** — all functions must have full type annotations
-- **Docstrings** — use Google-style docstrings for public functions
-- **Line length** — 88 characters (Black default)
-- **Imports** — sorted with `ruff` (isort-compatible)
+- **Python 3.11+** - use modern syntax and type hints
+- **Type annotations** - all functions must have full type annotations
+- **Docstrings** - use Google-style docstrings for public functions
+- **Line length** - 88 characters (Black default)
+- **Imports** - sorted with `ruff` (isort-compatible)
 
 ## Pull Request Guidelines
 
-1. **One feature/fix per PR** — keep changes focused
-2. **Write tests** — all new functionality must include tests
-3. **Update docs** — update relevant documentation
-4. **Conventional commits** — use [Conventional Commits](https://www.conventionalcommits.org/):
+1. **One feature/fix per PR** - keep changes focused
+2. **Write tests** - all new functionality must include tests
+3. **Update docs** - update relevant documentation
+4. **Conventional commits** - use [Conventional Commits](https://www.conventionalcommits.org/):
    - `feat:` new feature
    - `fix:` bug fix
    - `docs:` documentation
    - `test:` tests
    - `refactor:` code refactoring
    - `chore:` maintenance
-5. **Pass CI** — all checks must pass before merge
+5. **Pass CI** - all checks must pass before merge
 
 ## PR Checklist
 
@@ -84,11 +84,11 @@ poetry run pre-commit install
 
 ## Issue Labels
 
-- `good first issue` — great for newcomers
-- `help wanted` — we'd love your help
-- `bug` — something isn't working
-- `enhancement` — new feature or improvement
-- `documentation` — docs improvements
+- `good first issue` - great for newcomers
+- `help wanted` - we'd love your help
+- `bug` - something isn't working
+- `enhancement` - new feature or improvement
+- `documentation` - docs improvements
 
 ## Reporting Bugs
 
